@@ -99,7 +99,7 @@ It mainly involves three core technologies:
 
 ### 1. HTML5 – HyperText Markup Language
 
-HTML is the standard markup language used to create the structure of web pages.
+HTML is the standard markup language used to create the structure of web pages. 
 
 It defines elements such as headings, paragraphs, images, links, tables, forms, and sections.
 
