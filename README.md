@@ -11,7 +11,7 @@ A collection of **100 HTML, CSS, and JavaScript projects** developed through pra
 This repository showcases my hands-on learning in building interactive web pages, responsive user interfaces, animations, dynamic components, games, utility applications, and creative website designs.
 
 The projects focus on strengthening frontend development fundamentals through practical implementation and continuous coding practice.
-
+ 
 --- 
 
 ## 📌 Table of Contents
