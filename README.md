@@ -20,7 +20,7 @@ The projects focus on strengthening frontend development fundamentals through pr
 2. [Introduction to Frontend Development](#-introduction-to-frontend-development)
 3. [Technologies Explained](#-technologies-explained)
 4. [Core Concepts Covered](#-core-concepts-covered)
-5. [Project Collection](#-project-collection)
+5. [Project Collection](#-project-collection) 
 6. [Project Categories](#-project-categories)
 7. [How HTML, CSS and JavaScript Work Together](#-how-html-css-and-javascript-work-together)
 8. [Installation and Setup](#-installation-and-setup)
