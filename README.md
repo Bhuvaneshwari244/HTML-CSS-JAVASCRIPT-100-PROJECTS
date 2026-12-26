@@ -116,7 +116,7 @@ It defines elements such as headings, paragraphs, images, links, tables, forms, 
 - Buttons and containers
 
 **Example:**
-
+ 
 ```html
 <!DOCTYPE html>
 <html lang="en">
