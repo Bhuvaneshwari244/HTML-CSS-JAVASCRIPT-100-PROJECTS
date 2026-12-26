@@ -69,7 +69,7 @@ It mainly involves three core technologies:
 | CSS | Controls styling, layout, and appearance |
 | JavaScript | Adds functionality and interactivity |
 
-### Frontend Development Workflow
+### Frontend Development Workflow 
 
 ```text
         HTML
