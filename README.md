@@ -8,7 +8,7 @@
 
 A collection of **100 HTML, CSS, and JavaScript projects** developed through practical frontend development exercises.
 
-This repository showcases my hands-on learning in building interactive web pages, responsive user interfaces, animations, dynamic components, games, utility applications, and creative website designs.
+This repository showcases my hands-on learning in building interactive web pages, responsive user interfaces, animations, dynamic components, games, utility applications, and creative website designs. 
 
 The projects focus on strengthening frontend development fundamentals through practical implementation and continuous coding practice.
  
