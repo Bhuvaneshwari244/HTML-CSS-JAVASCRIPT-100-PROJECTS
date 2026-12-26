@@ -13,7 +13,7 @@ This repository showcases my hands-on learning in building interactive web pages
 The projects focus on strengthening frontend development fundamentals through practical implementation and continuous coding practice.
  
 --- 
-
+ 
 ## 📌 Table of Contents
 
 1. [About the Repository](#-about-the-repository)
